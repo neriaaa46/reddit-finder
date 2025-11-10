@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap');
+
+:root {
+  --color-blue: #1e4d9e;
+  --color-green: #2e7d32;
+  --color-yellow: #a76a00;
+  --color-red: #c62828;
+  --bg-blue: #e6f0ff;
+  --bg-green: #e6ffea;
+  --bg-yellow: #fff6e6;
+  --bg-red: #ffe6e6;
+  --primary-light: #f0f4f8;
+  --primary-dark:  #1b2a44;
+  --secondary-light: #8da6c6;
+  --secondary-dark:  #003366;
+  --gradient-start: #264165;
+  --gradient-end: #728cae;
+}
+
+html, body {
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+  background-attachment: fixed;
+  font-family: 'Montserrat', sans-serif;
+  color: var(--primary-light);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+
